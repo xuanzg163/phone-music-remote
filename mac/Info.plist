@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.mobilemusic.remote</string>
+<key>CFBundleName</key><string>手机音乐遥控器</string>
+<key>CFBundleDisplayName</key><string>手机音乐遥控器</string>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>CFBundleExecutable</key><string>PhoneMusicRemote</string>
+<key>CFBundleShortVersionString</key><string>1.4</string>
+<key>CFBundleVersion</key><string>6</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.music</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSBluetoothAlwaysUsageDescription</key><string>通过蓝牙连接你选择的手机，显示网易云歌曲、封面及红心并控制播放，音频仍留在手机。</string>
+<key>NSBluetoothPeripheralUsageDescription</key><string>通过蓝牙连接你的手机，查看并控制音乐播放。</string>
+</dict></plist>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="local.netease.probe" android:versionCode="6" android:versionName="1.4">
+    <uses-sdk android:minSdkVersion="31" android:targetSdkVersion="36"/>
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="true"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+    <queries><package android:name="com.netease.cloudmusic"/></queries>
+    <application android:label="手机音乐遥控器" android:allowBackup="false" android:usesCleartextTraffic="false"
+        android:theme="@style/Theme" android:icon="@drawable/brand" android:supportsRtl="true">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <service android:name=".RelayService" android:exported="false" android:foregroundServiceType="connectedDevice"/>
+        <service android:name=".MusicListener" android:label="手机音乐遥控器 · 音乐会话" android:exported="false"
+          android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter><action android:name="android.service.notification.NotificationListenerService"/></intent-filter>
+            <meta-data android:name="android.service.notification.default_filter_types" android:value="0"/>
+            <meta-data android:name="android.service.notification.disabled_filter_types" android:value="15"/>
+        </service>
+    </application>
+</manifest>

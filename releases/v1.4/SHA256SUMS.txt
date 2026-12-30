@@ -1,0 +1,2 @@
+fab2e43c5b8183413b61a62a445d759802438aa806e1cb64f82b050bbe028b34  PhoneMusicRemote-1.4-android.apk
+c0f7a187bcdc69391e65f4dfa7e498d6ae57583a3aefc3946fa517e9a29b6678  PhoneMusicRemote-1.4-macOS-arm64.zip

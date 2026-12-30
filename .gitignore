@@ -1,0 +1,42 @@
+# 本机历史版本、旧网页工具与诊断记录
+/backup/
+.DS_Store
+*.log
+*.tmp
+*.bak
+*.swp
+/.idea/
+/.vscode/
+.env
+.env.*
+
+# 本地构建结果与缓存
+/mac/build/
+*.app/
+*.dSYM/
+*.iconset/
+.gradle/
+.build/
+build/
+local.properties
+*.class
+*.dex
+*.apk
+*.idsig
+*.zip
+
+# 版本化发行附件
+!/releases/*/*.apk
+!/releases/*/*.zip
+
+# 签名材料及本地配置
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pem
+*.key
+*.mobileprovision
+**/suisheng-local/
+**/pass
+keystore.properties
